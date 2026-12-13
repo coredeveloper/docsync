@@ -1,0 +1,23 @@
+{
+  "data": {
+    "id": "20010",
+    "type": "database",
+    "title": "Untitled database 2026-10-13",
+    "status": "current",
+    "spaceId": "30001",
+    "snapshotToken": "v:1",
+    "body": {
+      "format": "csv",
+      "value": "field_name,type,configuration\r\nText field,text,\r\n\r\nview_name,layout,filters,sorts,hidden_fields,is_default,is_current\r\nView 1,table,,,,true,true\r\n\r\n_id,Text field\r\n1,\r\n2,"
+    },
+    "metadata": {
+      "hasSpaceInstructions": false,
+      "authorId": "fixture-account-3",
+      "version": {
+        "number": 1,
+        "createdAt": "2026-10-13T04:21:42.887Z",
+        "message": ""
+      }
+    }
+  }
+}

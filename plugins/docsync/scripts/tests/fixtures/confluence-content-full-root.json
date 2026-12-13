@@ -1,0 +1,30 @@
+{
+  "data": {
+    "id": "20001",
+    "type": "page",
+    "title": "Example Plugin Handbook",
+    "status": "current",
+    "spaceId": "30001",
+    "snapshotToken": "v:11",
+    "detail": "full",
+    "body": {
+      "format": "markdown",
+      "value": "\n\nWelcome to the handbook of the example plugin.\n\n## Where to start\n\nRead [Requirements for the Example Plugin](https://example.atlassian.net/wiki/spaces/EX/pages/20002/Requirements+for+the+Example+Plugin) first.\n",
+      "lossyConversion": true,
+      "lostFeatures": [
+        "ac:structured-macro"
+      ]
+    },
+    "metadata": {
+      "contentState": "Rough draft",
+      "hasSpaceInstructions": false,
+      "totalViews": 40,
+      "authorId": "fixture-account-2",
+      "version": {
+        "number": 11,
+        "createdAt": "2026-08-13T17:26:36.572Z",
+        "message": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Failed to get page: 404 Not Found. Details: {\\n  \\\"errors\\\": [\\n    {\\n      \\\"status\\\": 404,\\n      \\\"code\\\": \\\"NOT_FOUND\\\",\\n      \\\"title\\\": \\\"Cannot find a page with id [20099]\\\",\\n      \\\"detail\\\": null\\n    }\\n  ]\\n}\",\"statusCode\":404}",
+  "is_interrupt": false
+}

@@ -1,0 +1,45 @@
+{
+  "data": {
+    "results": [
+      {
+        "content": {
+          "id": "20009",
+          "type": "folder",
+          "status": "current",
+          "title": "Fixture Folder",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/folder/20009"
+          }
+        },
+        "title": "Fixture Folder",
+        "excerpt": "",
+        "url": "/spaces/EX/folder/20009",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-folder",
+        "lastModified": "2026-10-15T14:29:48.000Z",
+        "friendlyLastModified": "about an hour ago",
+        "score": 0
+      }
+    ],
+    "start": 0,
+    "limit": 1,
+    "size": 1,
+    "totalSize": 3,
+    "cqlQuery": "type = folder",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki",
+      "next": "/rest/api/search?next=true&cursor=_t_CTIwMDA5IEZJWFRVUkVDVVJTT1ItRg%3D%3D_h_W10%3D&limit=1&start=1&cql=type%20%3D%20folder"
+    }
+  }
+}

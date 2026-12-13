@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Unknown operation \\\"noSuchOperationAtAll\\\". Use discover to find valid operation names.\",\"statusCode\":400}",
+  "is_interrupt": false
+}

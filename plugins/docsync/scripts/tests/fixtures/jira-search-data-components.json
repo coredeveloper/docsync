@@ -1,0 +1,22 @@
+{
+  "data": {
+    "issues": [
+      {
+        "id": "10101",
+        "key": "EX-101",
+        "fields": {
+          "summary": "Mirror the fixture issue end to end",
+          "components": [
+            {
+              "id": "30101",
+              "name": "Docs & Tools"
+            }
+          ]
+        }
+      }
+    ],
+    "nextPageToken": "Zml4dHVyZSBqaXJhIHBhZ2UgdG9rZW4gY29tcG9uZW50cw",
+    "isLast": false,
+    "appliedContentFormat": "markdown"
+  }
+}

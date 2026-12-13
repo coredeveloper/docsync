@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Issue \\\"EX-99999\\\" not found\",\"statusCode\":404}",
+  "is_interrupt": false
+}

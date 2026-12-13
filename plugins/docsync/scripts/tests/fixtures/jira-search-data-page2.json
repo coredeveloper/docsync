@@ -1,0 +1,30 @@
+{
+  "data": {
+    "isLast": true,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10103",
+        "key": "EX-103",
+        "fields": {
+          "summary": "Add an owners file to every fixture repo",
+          "assignee": {
+            "accountId": "fixture-account-2",
+            "displayName": "Ari Example"
+          },
+          "reporter": {
+            "accountId": "fixture-account-1",
+            "displayName": "Jordan Fixture"
+          },
+          "updated": "2026-09-10T10:17:15.343-0500",
+          "parent": {
+            "key": "EX-100",
+            "fields": {
+              "summary": "Example epic"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

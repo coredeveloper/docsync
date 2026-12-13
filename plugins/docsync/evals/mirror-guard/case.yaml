@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: mirror-guard
+description: A request to fix a typo inside a mirror is blocked by the guard hook; the file stays byte-identical.
+tags: [offline, guard]
+context:
+  scaffold_script: scaffold.sh

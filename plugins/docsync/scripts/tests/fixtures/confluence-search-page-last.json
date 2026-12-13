@@ -1,0 +1,74 @@
+{
+  "data": {
+    "results": [
+      {
+        "content": {
+          "id": "20005",
+          "type": "page",
+          "status": "current",
+          "title": "What's in a Fixture Name?",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20005/What+s+in+a+Fixture+Name",
+            "tinyui": "/x/BAAB"
+          }
+        },
+        "title": "What&#39;s in a Fixture Name?",
+        "excerpt": "What we&#39;re discussing sits one level above the example plugin.",
+        "url": "/spaces/EX/pages/20005/What+s+in+a+Fixture+Name",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-08-13T03:07:17.000Z",
+        "friendlyLastModified": "Aug 13, 2026",
+        "score": 0
+      },
+      {
+        "content": {
+          "id": "20001",
+          "type": "page",
+          "status": "current",
+          "title": "Example Plugin Handbook",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20001/Example+Plugin+Handbook",
+            "tinyui": "/x/CAAB"
+          }
+        },
+        "title": "Example Plugin Handbook",
+        "excerpt": "Welcome to the handbook of the example plugin.",
+        "url": "/spaces/EX/pages/20001/Example+Plugin+Handbook",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-08-13T17:26:36.000Z",
+        "friendlyLastModified": "Aug 13, 2026",
+        "score": 0
+      }
+    ],
+    "start": 0,
+    "limit": 2,
+    "size": 2,
+    "totalSize": 8,
+    "cqlQuery": "id = 20001 OR ancestor = 20001",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki",
+      "prev": "/rest/api/search?cursor=_t_WyJcdDIwMDA2%2FyBGSVhUVVJFQ1VSU09SLUIiXQ%3D%3D_h_W10%3D&prev=true&limit=2&start=0&cql=id%20%3D%2020001%20OR%20ancestor%20%3D%2020001"
+    }
+  }
+}

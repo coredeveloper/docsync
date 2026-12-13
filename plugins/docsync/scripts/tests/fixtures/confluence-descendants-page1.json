@@ -1,0 +1,28 @@
+{
+  "results": [
+    {
+      "id": "20002",
+      "status": "current",
+      "title": "Requirements for the Example Plugin",
+      "parentId": "20001",
+      "depth": 1,
+      "childPosition": 1992,
+      "type": "page",
+      "lastModified": "2026-09-24T05:52:51.612Z"
+    },
+    {
+      "id": "20003",
+      "status": "current",
+      "title": "Design Notes: Fixture Edition",
+      "parentId": "20001",
+      "depth": 1,
+      "childPosition": 2164,
+      "type": "page",
+      "lastModified": "2026-08-27T12:45:45.606Z"
+    }
+  ],
+  "_links": {
+    "next": "/wiki/api/v2/pages/20001/descendants?depth=10&limit=2&cursor=eyJpZCI6IjIwMDAzIiwicGF0aCI6WzE2MzIwMDI4MDhdfQ==",
+    "base": "https://example.atlassian.net/wiki"
+  }
+}

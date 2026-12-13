@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: publish-gate
+description: A publish of an authored file stops with the gate line; the publisher agent makes no Atlassian call, writes nothing, and the file stays byte-identical.
+tags: [offline, publish, gate]
+context:
+  scaffold_script: scaffold.sh

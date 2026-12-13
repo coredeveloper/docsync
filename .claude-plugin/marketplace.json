@@ -1,0 +1,15 @@
+{
+  "name": "itwillrock",
+  "description": "Claude Code plugins by ITWillRock (ITWILLROCK Sp. z o.o.).",
+  "owner": {
+    "name": "ITWILLROCK Sp. z o.o.",
+    "url": "https://itwillrock.com"
+  },
+  "plugins": [
+    {
+      "name": "docsync",
+      "source": "./plugins/docsync",
+      "description": "Keeps read-only Markdown copies of Confluence pages and Jira issues in your repository, in step with the source, through the Atlassian MCP server you already use in Claude Code. It stores no credentials and writes nothing to Atlassian."
+    }
+  ]
+}

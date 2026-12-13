@@ -1,0 +1,27 @@
+{
+  "data": {
+    "id": "20006",
+    "type": "page",
+    "title": "Fixture Sync Overview",
+    "status": "draft",
+    "spaceId": "30001",
+    "snapshotToken": "d1:474",
+    "detail": "summary",
+    "summary": {
+      "excerpt": "Design principles Every part of the example plugin follows two principles. They come first because most of the decisions further down follow from them. 1. Agents do the work, skills hold the instructions An agent works in its own isolated context. It reads pages, calls tools and tries thi",
+      "wordCount": 7956,
+      "sectionCount": 33
+    },
+    "metadata": {
+      "hasSpaceInstructions": false,
+      "totalViews": 55,
+      "authorId": "fixture-account-1",
+      "version": {
+        "number": 1,
+        "createdAt": "2026-10-15T14:16:04.854Z",
+        "message": "",
+        "ncsStepVersion": "474"
+      }
+    }
+  }
+}

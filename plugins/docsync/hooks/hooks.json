@@ -1,0 +1,72 @@
+{
+  "description": "docsync hooks. capture-atlassian stages the Atlassian MCP responses a docsync run asked for and hands the model a short receipt instead of the page (inert without an active run, except that docsync's own agents never see a response no run expects). mirror-guard blocks hand edits to mirror files and to .docsync/. publish-guard blocks every Atlassian write by a docsync agent (publishing is not available in this release), lets a docsync agent run executeRead only with the one operation the script plans, and lets a person's own calls through. agent-bash-guard lets the docsync agents run the docsync script and nothing else. session-status prints one local status line at session start (no network). Each launcher runs the first of python3, python and py that actually runs Python 3.8 or later, so a Microsoft Store alias stub or an older Python cannot disable a hook. All are deterministic Python standard library scripts.",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "mcp__.*[Aa]tlassian.*__(getConfluenceContent|searchConfluence|executeRead|getJiraIssue|searchJiraIssuesUsingJql)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" </dev/null >/dev/null 2>&1 && exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/capture-atlassian.py\"; done; exit 0",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "mcp__.*[Aa]tlassian.*__(getConfluenceContent|searchConfluence|executeRead|getJiraIssue|searchJiraIssuesUsingJql)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" </dev/null >/dev/null 2>&1 && exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/capture-atlassian.py\"; done; exit 0",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" </dev/null >/dev/null 2>&1 && exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/mirror-guard.py\"; done; exit 0",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*[Aa]tlassian.*__(createConfluenceContent|updateConfluenceContent|executeWrite|executeDestructive|executeRead)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" </dev/null >/dev/null 2>&1 && exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/publish-guard.py\"; done; exit 0",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "input=$(cat); case \"$input\" in *'docsync-runner\"'*|*'docsync-publisher\"'*) ;; *) exit 0 ;; esac; for p in python3 python py; do \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" </dev/null >/dev/null 2>&1 && { printf '%s' \"$input\" | \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/agent-bash-guard.py\"; exit $?; }; done; exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "for p in python3 python py; do \"$p\" -c \"import sys; sys.exit(sys.version_info < (3, 8))\" </dev/null >/dev/null 2>&1 && exec \"$p\" \"${CLAUDE_PLUGIN_ROOT}/hooks/session-status.py\"; done; printf '%s\\n' '{\"hookSpecificOutput\":{\"hookEventName\":\"SessionStart\",\"additionalContext\":\"docsync: no Python 3.8 or later on PATH, the docsync guards are off; run python3 <folder>/doctor.py\"}}'; exit 0",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "data": {
+    "id": "10101",
+    "key": "EX-101",
+    "fields": {
+      "summary": "Mirror the fixture issue end to end",
+      "issuetype": {
+        "id": "7",
+        "description": "A user story (functionality or a feature expressed as a user goal).",
+        "name": "Story",
+        "subtask": false,
+        "hierarchyLevel": 0
+      },
+      "parent": {
+        "id": "10099",
+        "key": "EX-100",
+        "fields": {
+          "summary": "Example epic",
+          "status": {
+            "description": "",
+            "name": "Backlog",
+            "id": "10010",
+            "statusCategory": {
+              "id": 2,
+              "key": "new",
+              "colorName": "blue-gray",
+              "name": "To Do"
+            }
+          },
+          "priority": {
+            "name": "Medium",
+            "id": "10100"
+          },
+          "issuetype": {
+            "id": "6",
+            "description": "A big user story that needs to be broken down.",
+            "name": "Epic",
+            "subtask": false,
+            "hierarchyLevel": 1
+          }
+        }
+      },
+      "components": [
+        {
+          "id": "30101",
+          "name": "Docs & Tools"
+        }
+      ],
+      "created": "2026-08-31T09:15:26.455-0500",
+      "description": "**Goal.** Every fixture repo builds and runs its tests on every change.\n\n**Description.** A pipeline is a precondition of repo existence, not something added later. Ask Ari Example.",
+      "reporter": {
+        "accountId": "fixture-account-1",
+        "displayName": "Jordan Fixture",
+        "active": true,
+        "timeZone": "Etc/UTC",
+        "accountType": "atlassian"
+      },
+      "priority": {
+        "name": "Medium",
+        "id": "10100"
+      },
+      "labels": [],
+      "assignee": {
+        "accountId": "fixture-account-2",
+        "displayName": "Ari Example",
+        "active": true,
+        "timeZone": "Etc/UTC",
+        "accountType": "atlassian"
+      },
+      "updated": "2026-10-02T10:17:09.151-0500",
+      "status": {
+        "description": "",
+        "name": "Done",
+        "id": "10011",
+        "statusCategory": {
+          "id": 3,
+          "key": "done",
+          "colorName": "green",
+          "name": "Done"
+        }
+      }
+    },
+    "appliedContentFormat": "markdown"
+  }
+}

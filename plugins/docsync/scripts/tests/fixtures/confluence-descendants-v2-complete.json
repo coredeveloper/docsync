@@ -1,0 +1,52 @@
+{
+  "data": {
+    "results": [
+      {
+        "id": "20002",
+        "type": "page",
+        "title": "Requirements for the Example Plugin",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 1992,
+        "depth": 1
+      },
+      {
+        "id": "20003",
+        "type": "page",
+        "title": "Design Notes: Fixture Edition",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 2164,
+        "depth": 1
+      },
+      {
+        "id": "20004",
+        "type": "page",
+        "title": "Inventory of Fixtures",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 2482,
+        "depth": 1
+      },
+      {
+        "id": "20005",
+        "type": "page",
+        "title": "What's in a Fixture Name?",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 2628,
+        "depth": 1
+      },
+      {
+        "id": "20006",
+        "type": "page",
+        "title": "Fixture Sync Overview",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 3367,
+        "depth": 1
+      }
+    ],
+    "_links": {}
+  }
+}

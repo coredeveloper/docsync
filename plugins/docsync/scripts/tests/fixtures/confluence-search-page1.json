@@ -1,0 +1,74 @@
+{
+  "data": {
+    "results": [
+      {
+        "content": {
+          "id": "20008",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync: How-to Guide",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20008/Fixture+Sync+How-to+Guide",
+            "tinyui": "/x/BwAB"
+          }
+        },
+        "title": "Fixture Sync: How-to Guide",
+        "excerpt": "What this page is. The task-by-task guide.",
+        "url": "/spaces/EX/pages/20008/Fixture+Sync+How-to+Guide",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T09:59:51.000Z",
+        "friendlyLastModified": "about 5 hours ago",
+        "score": 0
+      },
+      {
+        "content": {
+          "id": "20007",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync: Installation",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20007/Fixture+Sync+Installation",
+            "tinyui": "/x/BgAB"
+          }
+        },
+        "title": "Fixture Sync: Installation",
+        "excerpt": "Status. This page describes the install of the first installable release.",
+        "url": "/spaces/EX/pages/20007/Fixture+Sync+Installation",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T14:14:08.000Z",
+        "friendlyLastModified": "about an hour ago",
+        "score": 0
+      }
+    ],
+    "start": 0,
+    "limit": 2,
+    "size": 2,
+    "totalSize": 8,
+    "cqlQuery": "id = 20001 OR ancestor = 20001",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki",
+      "next": "/rest/api/search?next=true&cursor=_t_CTIwMDA3IEZJWFRVUkVDVVJTT1ItQQ%3D%3D_h_W10%3D&limit=2&start=2&cql=id%20%3D%2020001%20OR%20ancestor%20%3D%2020001"
+    }
+  }
+}

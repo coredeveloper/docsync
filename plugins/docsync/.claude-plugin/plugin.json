@@ -1,0 +1,14 @@
+{
+  "name": "docsync",
+  "displayName": "ITWillRock DocSync",
+  "version": "0.3.0",
+  "description": "Keeps read-only Markdown copies of Confluence pages and Jira issues in your repository, in step with the source, through the Atlassian MCP server you already use in Claude Code. It stores no credentials and writes nothing to Atlassian.",
+  "author": {
+    "name": "Artem Panfilov",
+    "url": "https://itwillrock.com"
+  },
+  "homepage": "https://github.com/coredeveloper/docsync",
+  "repository": "https://github.com/coredeveloper/docsync",
+  "license": "Apache-2.0",
+  "keywords": ["confluence", "jira", "atlassian", "mcp", "sync", "mirror", "markdown", "documentation"]
+}

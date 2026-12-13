@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"getConfluenceContentDescendants failed: 404. Details: {\\\"errors\\\":[{\\\"status\\\":404,\\\"code\\\":\\\"NOT_FOUND\\\",\\\"title\\\":\\\"No content found with id : 29999\\\",\\\"detail\\\":null}]}\",\"statusCode\":404}",
+  "is_interrupt": false
+}

@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "No cloud ID found for hostname: nosuchsite.example.invalid",
+  "is_interrupt": false
+}

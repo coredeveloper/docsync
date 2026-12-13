@@ -1,0 +1,45 @@
+{
+  "data": {
+    "results": [
+      {
+        "content": {
+          "id": "20006",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync Overview",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20006/Fixture+Sync+Overview",
+            "tinyui": "/x/BQAB"
+          }
+        },
+        "title": "Fixture Sync Overview",
+        "excerpt": "Design principles\nEvery part of the example plugin follows two principles.",
+        "url": "/spaces/EX/pages/20006/Fixture+Sync+Overview",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T14:16:03.000Z",
+        "friendlyLastModified": "about an hour ago",
+        "score": 0
+      }
+    ],
+    "start": 0,
+    "limit": 1,
+    "size": 1,
+    "totalSize": 1,
+    "cqlQuery": "id = 20006",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "data": {
+    "totalCount": 18,
+    "nextPageToken": "Zml4dHVyZSBqaXJhIHBhZ2UgdG9rZW4gYWxsIG1vZGU",
+    "isLast": false,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10101",
+        "key": "EX-101",
+        "fields": {
+          "summary": "Mirror the fixture issue end to end"
+        }
+      }
+    ]
+  }
+}

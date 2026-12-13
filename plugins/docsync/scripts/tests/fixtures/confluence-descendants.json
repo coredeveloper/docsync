@@ -1,0 +1,67 @@
+{
+  "results": [
+    {
+      "id": "20002",
+      "status": "current",
+      "title": "Requirements for the Example Plugin",
+      "parentId": "20001",
+      "depth": 1,
+      "childPosition": 1992,
+      "type": "page",
+      "lastModified": "2026-09-24T05:52:51.612Z"
+    },
+    {
+      "id": "20003",
+      "status": "current",
+      "title": "Design Notes: Fixture Edition",
+      "parentId": "20001",
+      "depth": 1,
+      "childPosition": 2164,
+      "type": "page",
+      "lastModified": "2026-08-27T12:45:45.606Z"
+    },
+    {
+      "id": "20004",
+      "status": "current",
+      "title": "API #2 \"Quoted\" Details",
+      "parentId": "20003",
+      "depth": 2,
+      "childPosition": 2482,
+      "type": "page",
+      "lastModified": "2026-08-13T03:07:48.946Z"
+    },
+    {
+      "id": "20010",
+      "status": "current",
+      "title": "Archive",
+      "parentId": "20001",
+      "depth": 1,
+      "childPosition": 2600,
+      "type": "folder",
+      "lastModified": "2026-08-13T03:07:17.386Z"
+    },
+    {
+      "id": "20005",
+      "status": "current",
+      "title": "Old Notes",
+      "parentId": "20010",
+      "depth": 2,
+      "childPosition": 2628,
+      "type": "page",
+      "lastModified": "2026-08-13T03:07:17.386Z"
+    },
+    {
+      "id": "20006",
+      "status": "draft",
+      "title": "Draft Page",
+      "parentId": "20001",
+      "depth": 1,
+      "childPosition": 3367,
+      "type": "page",
+      "lastModified": "2026-10-01T12:59:51.366Z"
+    }
+  ],
+  "_links": {
+    "base": "https://example.atlassian.net/wiki"
+  }
+}

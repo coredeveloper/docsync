@@ -1,0 +1,16 @@
+{
+  "data": {
+    "results": [],
+    "start": 0,
+    "limit": 100,
+    "size": 0,
+    "totalSize": 0,
+    "cqlQuery": "ancestor = 20001 AND type = page AND lastmodified >= now ( \"-1m\" )",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki"
+    }
+  }
+}

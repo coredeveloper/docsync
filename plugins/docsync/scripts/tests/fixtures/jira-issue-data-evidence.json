@@ -1,0 +1,37 @@
+{
+  "data": {
+    "warning": "responseContentFormat: markdown was not applied - this content holds nodes markdown cannot represent (inline media, panels, expands, statuses, @mentions), which markdown would drop or return as literal text, so HTML was returned instead. Read it as HTML, and write it back as HTML with contentFormat: \"html\".",
+    "appliedContentFormat": "html",
+    "id": "10101",
+    "key": "EX-101",
+    "fields": {
+      "summary": "Mirror the fixture issue end to end",
+      "description": "<p data-local-id=\"fixture-local-9\"><strong>Goal.</strong> Every fixture repo builds and runs its tests on every change.</p><p data-local-id=\"fixture-local-10\"><strong>Description.</strong> A pipeline is a precondition of repo existence, not something added later.</p>",
+      "status": {
+        "name": "Done",
+        "statusCategory": {
+          "name": "Done"
+        }
+      },
+      "assignee": {
+        "accountId": "fixture-account-2",
+        "displayName": "Ari Example"
+      },
+      "reporter": {
+        "accountId": "fixture-account-1",
+        "displayName": "Jordan Fixture"
+      },
+      "updated": "2026-10-02T10:17:09.181-0500",
+      "parent": {
+        "id": "10099",
+        "key": "EX-100",
+        "fields": {
+          "summary": "Example epic"
+        }
+      },
+      "comment": {
+        "total": 4
+      }
+    }
+  }
+}

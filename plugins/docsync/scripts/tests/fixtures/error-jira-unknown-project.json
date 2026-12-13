@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"JQL validation failed: The value 'NOSUCHPROJECT' does not exist for the field 'project'.\",\"field\":\"project\",\"repairHint\":\"\\\"NOSUCHPROJECT\\\" is not a known value for project on this site. Check project keys, status names, and quoting.\",\"statusCode\":400}",
+  "is_interrupt": false
+}

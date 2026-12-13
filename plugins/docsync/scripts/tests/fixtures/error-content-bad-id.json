@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"getConfluenceContent failed: 400. Details: {\\\"errors\\\":[{\\\"status\\\":400,\\\"code\\\":\\\"INVALID_REQUEST_PARAMETER\\\",\\\"title\\\":\\\"Provided value {not-a-number} for 'id' is not the correct type. Expected type is long.\\\",\\\"detail\\\":null}]}\",\"statusCode\":400}",
+  "is_interrupt": false
+}

@@ -1,0 +1,70 @@
+{
+  "data": {
+    "issues": [
+      {
+        "id": "10101",
+        "key": "EX-101",
+        "fields": {
+          "summary": "Mirror the fixture issue end to end",
+          "issuetype": {
+            "id": "7",
+            "description": "A user story (functionality or a feature expressed as a user goal).",
+            "name": "Story",
+            "subtask": false,
+            "hierarchyLevel": 0
+          },
+          "parent": {
+            "id": "10099",
+            "key": "EX-100",
+            "fields": {
+              "summary": "Example epic",
+              "status": {
+                "description": "",
+                "name": "Backlog",
+                "id": "10010",
+                "statusCategory": {
+                  "id": 2,
+                  "key": "new",
+                  "colorName": "blue-gray",
+                  "name": "To Do"
+                }
+              },
+              "priority": {
+                "name": "Medium",
+                "id": "10100"
+              },
+              "issuetype": {
+                "id": "6",
+                "description": "A big user story that needs to be broken down.",
+                "name": "Epic",
+                "subtask": false,
+                "hierarchyLevel": 1
+              }
+            }
+          },
+          "components": [
+            {
+              "id": "30101",
+              "name": "Docs & Tools"
+            }
+          ],
+          "updated": "2026-10-02T10:17:09.181-0500",
+          "status": {
+            "description": "",
+            "name": "Done",
+            "id": "10011",
+            "statusCategory": {
+              "id": 3,
+              "key": "done",
+              "colorName": "green",
+              "name": "Done"
+            }
+          }
+        }
+      }
+    ],
+    "nextPageToken": "Zml4dHVyZSBqaXJhIHBhZ2UgdG9rZW4gZnVsbCB2aWV3",
+    "isLast": false,
+    "appliedContentFormat": "markdown"
+  }
+}

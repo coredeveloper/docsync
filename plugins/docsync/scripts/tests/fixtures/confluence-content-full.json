@@ -1,0 +1,30 @@
+{
+  "data": {
+    "id": "20003",
+    "type": "page",
+    "title": "Design Notes: Fixture Edition",
+    "status": "current",
+    "spaceId": "30001",
+    "snapshotToken": "v:4",
+    "detail": "full",
+    "body": {
+      "format": "markdown",
+      "value": "\n\nThis page holds the design notes of the fixture world. See: [Inventory of Fixtures](https://example.atlassian.net/wiki/spaces/EX/pages/20004/Inventory+of+Fixtures) for the list.\n\nTable of Contents\n\n## Why fixtures\n\nA fixture is a recorded shape with invented values.\n\n## What a fixture keeps\n\n- **Key paths.** Every key the server sends.\n- **Types.** Number stays number.\n\nA closing line with *emphasis*.\n",
+      "lossyConversion": true,
+      "lostFeatures": [
+        "ac:structured-macro",
+        "ac:inline-comment-marker"
+      ]
+    },
+    "metadata": {
+      "hasSpaceInstructions": false,
+      "totalViews": 12,
+      "authorId": "fixture-account-1",
+      "version": {
+        "number": 4,
+        "createdAt": "2026-10-12T09:15:22.318Z",
+        "message": "Tighten the fixture notes"
+      }
+    }
+  }
+}

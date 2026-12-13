@@ -1,0 +1,27 @@
+{
+  "data": {
+    "results": [
+      {
+        "id": "20002",
+        "type": "page",
+        "title": "Requirements for the Example Plugin",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 1992,
+        "depth": 1
+      },
+      {
+        "id": "20003",
+        "type": "page",
+        "title": "Design Notes: Fixture Edition",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 2164,
+        "depth": 1
+      }
+    ],
+    "_links": {
+      "next": "/wiki/api/v2/agentic/content/20001/descendants?depth=10&limit=2&cursor=eyJpZCI6IjIwMDAzIiwicGF0aCI6WzkwMDAwMDAwMSwyMTY0XX0="
+    }
+  }
+}

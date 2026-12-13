@@ -1,0 +1,27 @@
+{
+  "data": {
+    "results": [
+      {
+        "id": "20006",
+        "type": "page",
+        "title": "Fixture Sync Overview",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 3367,
+        "depth": 1
+      },
+      {
+        "id": "20007",
+        "type": "page",
+        "title": "Fixture Sync: Installation",
+        "status": "current",
+        "parentId": "20006",
+        "childPosition": 493,
+        "depth": 2
+      }
+    ],
+    "_links": {
+      "next": "/wiki/api/v2/agentic/content/20001/descendants?cursor=eyJpZCI6IjIwMDA3IiwicGF0aCI6WzkwMDAwMDAwMSwzMzY3LDQ5M119&depth=10&limit=2"
+    }
+  }
+}

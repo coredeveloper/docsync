@@ -1,0 +1,1 @@
+{"issues": {"totalCount": 2, "nodes": [], "webUrl": "https://example.atlassian.net/issues/?jql=x"}, "context": {"clientName": "anthropic", "toolName": "searchJiraIssuesUsingJql"}}

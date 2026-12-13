@@ -1,0 +1,4 @@
+{
+  "hook_event_name": "PostToolUse",
+  "tool_response": "403 The app is not installed on this instance"
+}

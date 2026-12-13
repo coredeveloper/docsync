@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Invalid input for getConfluenceContentDescendants: contentId: Required\",\"statusCode\":400}",
+  "is_interrupt": false
+}

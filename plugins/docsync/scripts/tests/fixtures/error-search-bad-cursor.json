@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"searchConfluence failed: 400. Details: {\\\"statusCode\\\":400,\\\"message\\\":\\\"com.atlassian.confluence.api.service.exceptions.scale.SSStatusCodeException: CQL was parsed but the search manager was unable to execute the search. Error message: com.atlassian.confluence.api.service.exceptions.scale.SSStatusCodeException: There was an illegal request passed to XP-Search Aggregator API : HTTP/1.1 400 Bad Request\\\"}\",\"statusCode\":400}",
+  "is_interrupt": false
+}

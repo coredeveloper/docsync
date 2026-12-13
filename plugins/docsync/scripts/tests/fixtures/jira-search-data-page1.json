@@ -1,0 +1,53 @@
+{
+  "data": {
+    "nextPageToken": "Zml4dHVyZSBqaXJhIHBhZ2UgdG9rZW4gb25lIG9mIHR3bw",
+    "isLast": false,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10101",
+        "key": "EX-101",
+        "fields": {
+          "summary": "Mirror the fixture issue end to end",
+          "assignee": {
+            "accountId": "fixture-account-2",
+            "displayName": "Ari Example"
+          },
+          "reporter": {
+            "accountId": "fixture-account-1",
+            "displayName": "Jordan Fixture"
+          },
+          "updated": "2026-10-02T10:17:09.181-0500",
+          "parent": {
+            "key": "EX-100",
+            "fields": {
+              "summary": "Example epic"
+            }
+          }
+        }
+      },
+      {
+        "id": "10102",
+        "key": "EX-102",
+        "fields": {
+          "summary": "Enforce the fixture check on every change",
+          "assignee": {
+            "accountId": "fixture-account-1",
+            "displayName": "Jordan Fixture"
+          },
+          "reporter": {
+            "accountId": "fixture-account-1",
+            "displayName": "Jordan Fixture"
+          },
+          "updated": "2026-09-25T10:17:14.145-0500",
+          "parent": {
+            "key": "EX-100",
+            "fields": {
+              "summary": "Example epic"
+            }
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "data": {
+    "id": "20009",
+    "type": "folder",
+    "title": "Fixture Folder",
+    "status": "current",
+    "spaceId": "30001",
+    "snapshotToken": "v:1",
+    "metadata": {
+      "hasSpaceInstructions": false,
+      "authorId": "fixture-account-3",
+      "version": {
+        "number": 1,
+        "createdAt": "2026-10-15T14:29:48.141Z",
+        "message": ""
+      }
+    }
+  }
+}

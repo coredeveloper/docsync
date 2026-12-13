@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"getConfluenceContentDescendants failed: 400. Details: {\\\"errors\\\":[{\\\"status\\\":400,\\\"code\\\":\\\"INVALID_REQUEST_PARAMETER\\\",\\\"title\\\":\\\"Provided value {garbage} for 'cursor' is not the correct type. Expected type is Cursor.\\\",\\\"detail\\\":\\\"The provided cursor was not valid. You can get a new valid cursor by making the original pagination request again.\\\"}]}\",\"statusCode\":400}",
+  "is_interrupt": false
+}

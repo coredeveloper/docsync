@@ -1,0 +1,131 @@
+{
+  "data": {
+    "id": "10101",
+    "key": "EX-101",
+    "fields": {
+      "summary": "Mirror the fixture issue end to end",
+      "parent": {
+        "id": "10099",
+        "key": "EX-100",
+        "fields": {
+          "summary": "Example epic",
+          "status": {
+            "description": "",
+            "name": "Backlog",
+            "id": "10010",
+            "statusCategory": {
+              "id": 2,
+              "key": "new",
+              "colorName": "blue-gray",
+              "name": "To Do"
+            }
+          },
+          "priority": {
+            "name": "Medium",
+            "id": "10100"
+          },
+          "issuetype": {
+            "id": "6",
+            "description": "A big user story that needs to be broken down.",
+            "name": "Epic",
+            "subtask": false,
+            "hierarchyLevel": 1
+          }
+        }
+      },
+      "components": [
+        {
+          "id": "30101",
+          "name": "Docs & Tools"
+        }
+      ],
+      "reporter": {
+        "accountId": "fixture-account-1",
+        "displayName": "Jordan Fixture",
+        "active": true,
+        "timeZone": "Etc/UTC",
+        "accountType": "atlassian"
+      },
+      "comment": {
+        "comments": [
+          {
+            "id": "40001",
+            "author": {
+              "accountId": "fixture-account-3",
+              "displayName": "Priya Sample",
+              "active": true,
+              "timeZone": "Etc/UTC",
+              "accountType": "atlassian"
+            },
+            "body": "<p data-local-id=\"fixture-local-1\"><span data-local-id=\"fixture-local-2\" data-type=\"mention\" data-user-id=\"fixture-account-1\">@Jordan Fixture</span> - the same note applies here as on the other fixture stories, see <a href=\"https://example.atlassian.net/browse/EX-102\" data-card-appearance=\"inline\">https://example.atlassian.net/browse/EX-102</a>.<br><br>cc <span data-local-id=\"fixture-local-3\" data-type=\"mention\" data-user-id=\"fixture-account-2\">@Ari Example</span> </p>",
+            "updateAuthor": {
+              "accountId": "fixture-account-3",
+              "displayName": "Priya Sample",
+              "active": true,
+              "timeZone": "Etc/UTC",
+              "accountType": "atlassian"
+            },
+            "created": "2026-09-02T00:08:56.128-0500",
+            "updated": "2026-09-02T00:08:56.128-0500",
+            "jsdPublic": true
+          },
+          {
+            "id": "40002",
+            "author": {
+              "accountId": "fixture-account-2",
+              "displayName": "Ari Example",
+              "active": true,
+              "timeZone": "Etc/UTC",
+              "accountType": "atlassian"
+            },
+            "body": "<p data-local-id=\"fixture-local-4\">The current <code>/OWNERS</code> file takes the right approach, but it has a gap:</p><pre data-local-id=\"fixture-local-5\" data-wrap=\"true\"><code>* @example/fixture-team\n/docs/ @example/docs-team\n</code></pre><ul data-local-id=\"fixture-local-6\"><li data-local-id=\"fixture-local-7\"><p data-local-id=\"fixture-local-8\">First point, with a &#039;quoted&#039; word.</p></li></ul>",
+            "updateAuthor": {
+              "accountId": "fixture-account-2",
+              "displayName": "Ari Example",
+              "active": true,
+              "timeZone": "Etc/UTC",
+              "accountType": "atlassian"
+            },
+            "created": "2026-09-02T07:19:28.902-0500",
+            "updated": "2026-09-02T07:19:28.902-0500",
+            "jsdPublic": true
+          },
+          {
+            "id": "40003",
+            "author": {
+              "accountId": "fixture-account-1",
+              "displayName": "Jordan Fixture",
+              "active": true,
+              "timeZone": "Etc/UTC",
+              "accountType": "atlassian"
+            },
+            "body": "<p>Scope: confirmed. Done: the change is merged.</p><p>Acceptance Criteria:</p><p>file present: done<br>review required: done</p>",
+            "updateAuthor": {
+              "accountId": "fixture-account-1",
+              "displayName": "Jordan Fixture",
+              "active": true,
+              "timeZone": "Etc/UTC",
+              "accountType": "atlassian"
+            },
+            "created": "2026-09-10T06:06:36.266-0500",
+            "updated": "2026-09-10T06:06:36.266-0500",
+            "jsdPublic": true
+          }
+        ],
+        "maxResults": 3,
+        "total": 3,
+        "startAt": 0
+      },
+      "assignee": {
+        "accountId": "fixture-account-2",
+        "displayName": "Ari Example",
+        "active": true,
+        "timeZone": "Etc/UTC",
+        "accountType": "atlassian"
+      },
+      "updated": "2026-09-10T10:17:15.343-0500"
+    },
+    "appliedContentFormat": "html",
+    "warning": "responseContentFormat: markdown was not applied - this content holds nodes markdown cannot represent (inline media, panels, expands, statuses, @mentions), which markdown would drop or return as literal text, so HTML was returned instead. Read it as HTML, and write it back as HTML with contentFormat: \"html\"."
+  }
+}

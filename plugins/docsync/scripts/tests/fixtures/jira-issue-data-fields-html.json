@@ -1,0 +1,30 @@
+{
+  "data": {
+    "id": "10201",
+    "key": "EX-201",
+    "fields": {
+      "summary": "Collect the fixture logs in one place",
+      "issuetype": {"id": "7", "name": "Story", "subtask": false, "hierarchyLevel": 0},
+      "parent": {"id": "10200", "key": "EX-200", "fields": {"summary": "Example epic", "status": {"name": "Backlog"}}},
+      "components": [{"id": "30201", "name": "Platform"}],
+      "created": "2026-09-01T05:44:31.581-0500",
+      "description": "<p><strong>Goal.</strong> Fixture workers log in one shape.</p><p>Ask jordan.fixture@example.com.</p>",
+      "reporter": {"accountId": "fixture-account-1", "emailAddress": "jordan.fixture@example.com", "displayName": "Jordan Fixture", "active": true, "accountType": "atlassian"},
+      "priority": {"name": "Medium", "id": "10100"},
+      "labels": [],
+      "comment": {"comments": [{"id": "9101", "author": {"accountId": "fixture-account-3", "displayName": "Priya Sample", "active": true, "accountType": "atlassian"}, "body": "<p data-local-id=\"a1\">Hi <span data-local-id=\"m1\" data-type=\"mention\" data-user-id=\"fixture-account-1\">@Jordan Fixture</span> please add a note.</p>", "created": "2026-10-12T11:15:27.929-0500", "updated": "2026-10-12T11:15:27.929-0500", "jsdPublic": true}], "maxResults": 1, "total": 1, "startAt": 0},
+      "issuelinks": [],
+      "assignee": null,
+      "updated": "2026-10-29T11:49:29.151-0500",
+      "status": {"description": "", "name": "Backlog", "id": "10010", "statusCategory": {"id": 2, "key": "new", "colorName": "blue-gray", "name": "To Do"}},
+      "customFields": {
+        "Acceptance Criteria": {
+          "id": "customfield_10050",
+          "value": "<ul><li><p>Every fixture worker logs one record per event. A long error is one record.</p></li><li><p>Each record holds the run number. The shared logger adds it.</p></li><li><p>Records hold no secrets. See <a href=\"https://example.test/guide\">the fixture guide</a>.</p></li></ul>"
+        }
+      }
+    },
+    "appliedContentFormat": "html",
+    "warning": "responseContentFormat: markdown was not applied — this content holds nodes markdown cannot represent (inline media, panels, expands, statuses, @mentions), which markdown would drop or return as literal text, so HTML was returned instead. Read it as HTML, and write it back as HTML with contentFormat: \"html\"."
+  }
+}

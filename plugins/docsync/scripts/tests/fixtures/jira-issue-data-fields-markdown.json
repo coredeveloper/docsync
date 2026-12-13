@@ -1,0 +1,16 @@
+{
+  "data": {
+    "id": "10201",
+    "key": "EX-201",
+    "fields": {
+      "summary": "Collect the fixture logs in one place",
+      "customFields": {
+        "Acceptance Criteria": {
+          "id": "customfield_10050",
+          "value": "* Every fixture worker logs one record per event. A long error is one record.\n* Each record holds the run number. The shared logger adds it.\n* Records hold no secrets. See [the fixture guide](https://example.test/guide).\n\n"
+        }
+      }
+    },
+    "appliedContentFormat": "markdown"
+  }
+}

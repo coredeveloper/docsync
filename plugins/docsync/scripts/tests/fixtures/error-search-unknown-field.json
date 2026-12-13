@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"searchConfluence failed: 400. Details: {\\\"statusCode\\\":400,\\\"data\\\":{\\\"authorized\\\":true,\\\"valid\\\":true,\\\"errors\\\":[],\\\"successful\\\":true},\\\"message\\\":\\\"com.atlassian.confluence.api.service.exceptions.api.BadRequestException: No field exists with the name: 'status' Did you mean one of : space, subtype, space.key, siteSearch, space.type\\\"}\",\"field\":\"status\",\"repairHint\":\"Closest is pageStatus, which takes site-specific labels (e.g. \\\"In Progress\\\", \\\"Verified\\\").\",\"statusCode\":400}",
+  "is_interrupt": false
+}

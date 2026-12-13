@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Invalid input for getConfluenceContentDescendants: limit: Number must be less than or equal to 250\",\"statusCode\":400}",
+  "is_interrupt": false
+}

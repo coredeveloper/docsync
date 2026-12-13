@@ -1,0 +1,75 @@
+{
+  "data": {
+    "results": [
+      {
+        "content": {
+          "id": "20006",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync Overview",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20006/Fixture+Sync+Overview",
+            "tinyui": "/x/BQAB"
+          }
+        },
+        "title": "Fixture Sync Overview",
+        "excerpt": "Design principles\nEvery part of the example plugin follows two principles.",
+        "url": "/spaces/EX/pages/20006/Fixture+Sync+Overview",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T14:16:03.000Z",
+        "friendlyLastModified": "about an hour ago",
+        "score": 0
+      },
+      {
+        "content": {
+          "id": "20002",
+          "type": "page",
+          "status": "current",
+          "title": "Requirements for the Example Plugin",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20002/Requirements+for+the+Example+Plugin",
+            "tinyui": "/x/AQAB"
+          }
+        },
+        "title": "Requirements for the Example Plugin",
+        "excerpt": "Change Log\nDate\nChange\nWhy\n2026-08-13 \nInitial draft\nEvery example plugin must have the following properties.",
+        "url": "/spaces/EX/pages/20002/Requirements+for+the+Example+Plugin",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-09-24T05:52:51.000Z",
+        "friendlyLastModified": "Sep 24, 2026",
+        "score": 0
+      }
+    ],
+    "start": 0,
+    "limit": 2,
+    "size": 2,
+    "totalSize": 8,
+    "cqlQuery": "id = 20001 OR ancestor = 20001",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki",
+      "next": "/rest/api/search?next=true&cursor=_t_WyJcdDIwMDA2%2FyBGSVhUVVJFQ1VSU09SLUIiXQ%3D%3D_h_W10%3D&limit=2&start=2&cql=id%20%3D%2020001%20OR%20ancestor%20%3D%2020001",
+      "prev": "/rest/api/search?cursor=_t_CTIwMDA3IEZJWFRVUkVDVVJTT1ItQQ%3D%3D_h_W10%3D&prev=true&limit=2&start=0&cql=id%20%3D%2020001%20OR%20ancestor%20%3D%2020001"
+    }
+  }
+}

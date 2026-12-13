@@ -1,0 +1,39 @@
+{
+  "data": {
+    "id": "10212",
+    "key": "EX-212",
+    "fields": {
+      "summary": "Add fixture contract tests",
+      "issuetype": {"id": "7", "description": "A user story.", "name": "Story", "subtask": false, "hierarchyLevel": 0},
+      "parent": {"id": "10205", "key": "EX-205", "fields": {"summary": "Example epic", "status": {"name": "Backlog"}, "issuetype": {"id": "6", "name": "Epic"}}},
+      "components": [{"id": "30202", "name": "Fixture Structure"}],
+      "created": "2026-09-01T06:05:45.398-0500",
+      "description": "Contract tests for the fixture workers, on the specs of the blocking issue.",
+      "reporter": {"accountId": "fixture-account-1", "emailAddress": "jordan.fixture@example.com", "displayName": "Jordan Fixture", "active": true, "timeZone": "Etc/UTC", "accountType": "atlassian"},
+      "priority": {"name": "Medium", "id": "10100"},
+      "labels": [],
+      "comment": {"comments": [], "maxResults": 0, "total": 0, "startAt": 0},
+      "issuelinks": [
+        {
+          "id": "70002",
+          "type": {"id": "10000", "name": "Blocks", "inward": "is blocked by", "outward": "blocks"},
+          "inwardIssue": {
+            "id": "10211",
+            "key": "EX-211",
+            "fields": {
+              "summary": "Commit the fixture specs with a CI check",
+              "status": {"description": "", "name": "Done", "id": "10011", "statusCategory": {"id": 3, "key": "done", "colorName": "green", "name": "Done"}},
+              "priority": {"name": "Medium", "id": "10100"},
+              "issuetype": {"id": "7", "name": "Story", "subtask": false, "hierarchyLevel": 0}
+            }
+          }
+        }
+      ],
+      "assignee": null,
+      "updated": "2026-10-29T11:49:42.318-0500",
+      "status": {"description": "", "name": "Backlog", "id": "10010", "statusCategory": {"id": 2, "key": "new", "colorName": "blue-gray", "name": "To Do"}},
+      "customFields": {"Acceptance Criteria": {"id": "customfield_10050"}}
+    },
+    "appliedContentFormat": "markdown"
+  }
+}

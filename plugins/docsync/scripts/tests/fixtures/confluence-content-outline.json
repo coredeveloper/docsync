@@ -1,0 +1,47 @@
+{
+  "data": {
+    "id": "20006",
+    "type": "page",
+    "title": "Fixture Sync Overview",
+    "status": "current",
+    "spaceId": "30001",
+    "snapshotToken": "v:4",
+    "detail": "outline",
+    "outline": [
+      {
+        "level": 1,
+        "text": "Design principles"
+      },
+      {
+        "level": 2,
+        "text": "1. Agents do the work, skills hold the instructions"
+      },
+      {
+        "level": 2,
+        "text": "2. Look before you load"
+      },
+      {
+        "level": 1,
+        "text": "What does it do?"
+      },
+      {
+        "level": 1,
+        "text": "How does a sync work?"
+      },
+      {
+        "level": 2,
+        "text": "Step 1: tripwire"
+      }
+    ],
+    "metadata": {
+      "hasSpaceInstructions": false,
+      "totalViews": 55,
+      "authorId": "fixture-account-1",
+      "version": {
+        "number": 4,
+        "createdAt": "2026-10-15T14:16:03.405Z",
+        "message": "Correct the install statements"
+      }
+    }
+  }
+}

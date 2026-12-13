@@ -1,0 +1,19 @@
+{
+  "data": {
+    "nextPageToken": "Zml4dHVyZSBqaXJhIHBhZ2UgdG9rZW4gZW1wdHkgZmllbGRz",
+    "isLast": false,
+    "appliedContentFormat": "markdown",
+    "issues": [
+      {
+        "id": "10103",
+        "key": "EX-103",
+        "fields": {}
+      },
+      {
+        "id": "10104",
+        "key": "EX-104",
+        "fields": {}
+      }
+    ]
+  }
+}

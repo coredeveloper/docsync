@@ -1,0 +1,27 @@
+{
+  "data": {
+    "results": [
+      {
+        "id": "20004",
+        "type": "page",
+        "title": "Inventory of Fixtures",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 2482,
+        "depth": 1
+      },
+      {
+        "id": "20005",
+        "type": "page",
+        "title": "What's in a Fixture Name?",
+        "status": "current",
+        "parentId": "20001",
+        "childPosition": 2628,
+        "depth": 1
+      }
+    ],
+    "_links": {
+      "next": "/wiki/api/v2/agentic/content/20001/descendants?cursor=eyJpZCI6IjIwMDA1IiwicGF0aCI6WzkwMDAwMDAwMSwyNjI4XX0=&depth=10&limit=2"
+    }
+  }
+}

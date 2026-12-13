@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "MCP error -32602: Input validation error: Invalid arguments for tool searchConfluence: Number must be less than or equal to 100 at limit",
+  "is_interrupt": false
+}

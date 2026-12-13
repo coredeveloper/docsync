@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Failed to get page: 401 Unauthorized. Details: {\\n  \\\"code\\\": 401\\n}\",\"statusCode\":401}",
+  "is_interrupt": false
+}

@@ -1,0 +1,5 @@
+{
+  "hook_event_name": "PostToolUseFailure",
+  "error": "{\"error\":true,\"message\":\"Failed to get page descendants: 403 Forbidden. Details: {\\n  \\\"code\\\": 403,\\n  \\\"message\\\": \\\"The app is not installed on this instance\\\"\\n}\",\"statusCode\":403}",
+  "is_interrupt": false
+}

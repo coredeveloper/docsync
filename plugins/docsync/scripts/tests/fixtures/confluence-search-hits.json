@@ -1,0 +1,101 @@
+{
+  "data": {
+    "results": [
+      {
+        "content": {
+          "id": "20008",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync: How-to Guide",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20008/Fixture+Sync+How-to+Guide",
+            "tinyui": "/x/BwAB"
+          }
+        },
+        "title": "Fixture Sync: How-to Guide",
+        "excerpt": "What this page is. The task-by-task guide.",
+        "url": "/spaces/EX/pages/20008/Fixture+Sync+How-to+Guide",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T09:59:51.000Z",
+        "friendlyLastModified": "about 5 hours ago",
+        "score": 0
+      },
+      {
+        "content": {
+          "id": "20007",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync: Installation",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20007/Fixture+Sync+Installation",
+            "tinyui": "/x/BgAB"
+          }
+        },
+        "title": "Fixture Sync: Installation",
+        "excerpt": "Status. This page describes the install of the first installable release.",
+        "url": "/spaces/EX/pages/20007/Fixture+Sync+Installation",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T14:14:08.000Z",
+        "friendlyLastModified": "about an hour ago",
+        "score": 0
+      },
+      {
+        "content": {
+          "id": "20006",
+          "type": "page",
+          "status": "current",
+          "title": "Fixture Sync Overview",
+          "childTypes": {},
+          "macroRenderedOutput": {},
+          "restrictions": {},
+          "_links": {
+            "webui": "/spaces/EX/pages/20006/Fixture+Sync+Overview",
+            "tinyui": "/x/BQAB"
+          }
+        },
+        "title": "Fixture Sync Overview",
+        "excerpt": "Design principles\nEvery part of the example plugin follows two principles.",
+        "url": "/spaces/EX/pages/20006/Fixture+Sync+Overview",
+        "resultGlobalContainer": {
+          "title": "Example Space",
+          "displayUrl": "/spaces/EX"
+        },
+        "breadcrumbs": [],
+        "entityType": "content",
+        "iconCssClass": "aui-icon content-type-page",
+        "lastModified": "2026-10-15T14:16:03.000Z",
+        "friendlyLastModified": "about an hour ago",
+        "score": 0
+      }
+    ],
+    "start": 0,
+    "limit": 100,
+    "size": 3,
+    "totalSize": 3,
+    "cqlQuery": "ancestor = 20001 AND type = page AND lastmodified >= now ( \"-1440m\" )",
+    "searchDuration": 300,
+    "archivedResultCount": 0,
+    "_links": {
+      "base": "https://example.atlassian.net/wiki",
+      "context": "/wiki"
+    }
+  }
+}
